@@ -1,0 +1,7 @@
+print("Assignment")
+user_inp1 = input("Enter your name:")
+user_inp2 = input("Enter your college:")
+user_inp3 = input("Enter your major:")
+print("Here is your information "+"Your name is:"+user_inp1)
+print("Your major is:"+user_inp3)
+print("Your college is:"+user_inp2)
